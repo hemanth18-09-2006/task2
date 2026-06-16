@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Professional Portfolio Website - Software Engineer & Web Developer">
+    <title>Hemanth | Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="preloader">
+        <div class="spinner"></div>
+    </div>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">Hemanth Rayavarapu<span>.</span></a>
+            <ul class="nav-links">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button id="theme-toggle" aria-label="Toggle Theme"><i class="fas fa-moon"></i></button>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <header id="home" class="hero-section vertical-center">
+        <div class="hero-container fade-in">
+            <div class="hero-avatar">
+                <img src="images/image.jpeg" alt="Profile Picture" height="300px" width="300px">
+            </div>
+            <h2 class="hero-name">Hemanth Rayavarapu</h2>
+            <p class="hero-tagline">I am a <span id="typing-text"></span><span class="cursor">|</span></p>
+            <div class="hero-buttons">
+                <a href="#contact" class="btn btn-primary">Get In Touch</a>
+                <a href="resume/resume.pdf" class="btn btn-secondary" download><i class="fas fa-download"></i> Download Resume</a>
+            </div>
+        </div>
+    </header>
+
+    <section id="about" class="section reveal">
+        <h2 class="section-title">About Me</h2>
+        <div class="about-grid">
+            <div class="about-card glass">
+                <i class="fas fa-user-gradient card-icon"></i>
+                <h3>Who I Am</h3>
+                <p>I am a Computer Science and Engineering student passionate about programming, software development, and problem-solving. I have knowledge of HTML, CSS, JavaScript, Java, Python, SQL, and core computer science subjects. I am eager to learn new technologies, build innovative projects, and grow as a successful software engineer.</p>
+            </div>
+            <div class="about-card glass">
+                <i class="fas fa-graduation-cap card-icon"></i>
+                <h3>Education</h3>
+                <p><strong>B.Tech in Computer Science and Engineering (CSE)</strong><br>Pragati Engineering College | 2024 - 2028</p>
+                <p>Currently pursuing my undergraduate degree with a focus on programming, software development, and computer science fundamentals.
+                    Continuously enhancing my technical and problem-solving skills through academic learning and projects.</p>
+            </div>
+            <div class="about-card glass">
+                <i class="fas fa-bullseye card-icon"></i>
+                <h3>Goals & Interests</h3>
+                <p>🎯 To build a successful career in the software and technology industry as a skilled software engineer.<br>💻 Interested in Web Development, Software Development, and Emerging Technologies.<br>📚 Passionate about continuous learning, problem-solving, and improving technical skills.<br>🚀 Eager to work on innovative projects that create real-world impact and enhance user experiences.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="section reveal">
+        <h2 class="section-title">Technical Skills</h2>
+        <div class="skills-grid">
+            <div class="skills-category glass">
+                <h3><i class="fas fa-code"></i> Frontend</h3>
+                <div class="skill-item">
+                    <div class="skill-info"><span>HTML/CSS</span><span>85%</span></div>
+                    <div class="progress-bar"><div class="progress" style="--width: 85%"></div></div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-info"><span>JavaScript</span><span>80%</span></div>
+                    <div class="progress-bar"><div class="progress" style="--width: 80%"></div></div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-info"><span>React</span><span>65%</span></div>
+                    <div class="progress-bar"><div class="progress" style="--width: 65%"></div></div>
+                </div>
+            </div>
+            <div class="skills-category glass">
+                <h3><i class="fas fa-terminal"></i> Backend</h3>
+                <div class="skill-item">
+                    <div class="skill-info"><span>Node.js</span><span>60%</span></div>
+                    <div class="progress-bar"><div class="progress" style="--width: 60%"></div></div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-info"><span>Python</span><span>75%</span></div>
+                    <div class="progress-bar"><div class="progress" style="--width: 75%"></div></div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-info"><span>Java</span><span>75%</span></div>
+                    <div class="progress-bar"><div class="progress" style="--width: 75%"></div></div>
+                </div>
+            </div>
+            <div class="skills-category glass">
+                <h3><i class="fas fa-laptop-code"></i> DB & Tools</h3>
+                <div class="skill-item">
+                    <div class="skill-info"><span>MySQL</span><span>70%</span></div>
+                    <div class="progress-bar"><div class="progress" style="--width: 70%"></div></div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-info"><span>Git & GitHub</span><span>50%</span></div>
+                    <div class="progress-bar"><div class="progress" style="--width: 50%"></div></div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-info"><span>VS Code</span><span>85%</span></div>
+                    <div class="progress-bar"><div class="progress" style="--width: 85%"></div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="section reveal">
+        <h2 class="section-title">Featured Projects</h2>
+        <div class="projects-grid">
+    
+    <div class="project-card glass">
+        <div class="project-img">
+            <img src="images/hostel.png" alt="Hostel Management Project" height="300px" width="500px">
+        </div>
+        <div class="project-content">
+            <h3>Hostel Management System</h3>
+            <p>A full-scale web application handling student room allocations, automated fee tracking, and complaint logs. Features a modern dashboard for administrators to monitor check-ins dynamically.</p>
+            <div class="project-tags">
+                <span>HTML5</span><span>CSS3</span><span>JS</span>
+            </div>
+            <div class="project-links">
+                
+                <a href="https://github.com/hemanth18-09-2006/Hostel-Harmony.git" class="btn-sm btn-outline" target="_blank"><i class="fab fa-github"></i> Code</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="project-card glass">
+        <div class="project-img">
+            <img src="images/planner.png" alt="Nutrition Planner Project" height="300px" width="500px">
+        </div>
+        <div class="project-content">
+            <h3>AI Nutrition Planner</h3>
+            <p>A smart diet companion app utilizing a Python backend engine to generate custom meal structures based on calorie deficits, allergies, and specific caloric milestones inputted by users.</p>
+            <div class="project-tags">
+                <span>Python</span><span>HTML, CSS</span>
+            </div>
+            <div class="project-links">
+                
+                <a href="https://github.com/hemanth18-09-2006/Personalized-Nutrition-Planner.git" class="btn-sm btn-outline" target="_blank"><i class="fab fa-github"></i> Code</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="project-card glass">
+        <div class="project-img">
+            <img src="images/landing page.png" alt="Landing Page Project" height="300px" width="500px">
+        </div>
+        <div class="project-content">
+            <h3>Landing Page</h3>
+            <p>A highly optimized, SEO-friendly layout engineered with smooth scroll triggers, conversion-focused forms, and glassmorphic micro-interactions designed to elevate user retention rates.</p>
+            <div class="project-tags">
+                <span>HTML5</span><span>CSS3</span><span>JS</span>
+            </div>
+            <div class="project-links">
+                
+                <a href="https://github.com/hemanth18-09-2006/SCT_WD_1.git" class="btn-sm btn-outline" target="_blank"><i class="fab fa-github"></i> Code</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="project-card glass">
+        <div class="project-img">
+            <img src="images/stopwatch.png" alt="Stopwatch Project" height="300px" width="500px">
+        </div>
+        <div class="project-content">
+            <h3>High-Precision Stopwatch</h3>
+            <p>An ultra-responsive timing utility designed with millisecond execution processing. Supports lap times calculation, dynamic historical lists updates, and persistent state saving features.</p>
+            <div class="project-tags">
+                <span>HTML5</span><span>CSS3</span><span>JS</span>
+            </div>
+            <div class="project-links">
+                
+                <a href="https://github.com/hemanth18-09-2006/SCT_WD_2.git" class="btn-sm btn-outline" target="_blank"><i class="fab fa-github"></i> Code</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="project-card glass">
+        <div class="project-img">
+            <img src="images/quiz.png" alt="Quiz App Project" height="300px" width="500px">
+        </div>
+        <div class="project-content">
+            <h3>API-Driven Smart Quiz Platform</h3>
+            <p>An interactive trivia application utilizing dynamic REST API keys to fetch randomized categories. Built-in mechanisms safely inject questions, handle live countdown timers, and track metrics.</p>
+            <div class="project-tags">
+                <span>Fetch API</span><span>HTML5</span><span>CSS3</span><span>JS</span>
+            </div>
+            <div class="project-links">
+                
+                <a href="https://github.com/hemanth18-09-2006/SCT_WD_3.git" class="btn-sm btn-outline" target="_blank"><i class="fab fa-github"></i> Code</a>
+            </div>
+        </div>
+    </div>
+
+</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section reveal">
+        <h2 class="section-title">Get In Touch</h2>
+        <div class="contact-container">
+            <form id="contact-form" class="contact-form glass">
+                <div class="form-group">
+                    <input type="text" id="name" required placeholder=" ">
+                    <label for="name">Your Name</label>
+                    <span class="error-msg" id="name-error">Name is required</span>
+                </div>
+                <div class="form-group">
+                    <input type="gmail" id="gmail" required placeholder=" ">
+                    <label for="gmail">Your Gmail</label>
+                    <span class="error-msg" id="gmail-error">Enter a valid gmail address</span>
+                </div>
+                <div class="form-group">
+                    <input type="text" id="subject" required placeholder=" ">
+                    <label for="subject">Subject</label>
+                    <span class="error-msg" id="subject-error">Subject is required</span>
+                </div>
+                <div class="form-group">
+                    <textarea id="message" rows="5" required placeholder=" "></textarea>
+                    <label for="message">Message</label>
+                    <span class="error-msg" id="message-error">Please type your message</span>
+                </div>
+                <button type="submit" class="btn btn-primary submit-btn">Send Message <i class="fas fa-paper-plane"></i></button>
+            </form>
+            
+            <div class="social-links">
+                <a href="https://github.com/hemanth18-09-2006" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/hamenth-rayavarapu-870b65374/" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                <a href="mailto:hemanth@gmail.com" aria-label="Gmail"><i class="fas fa-envelope"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Hemanth Rayavarapu. All rights reserved. Crafted with care.</p>
+    </footer>
+
+    <button id="back-to-top" aria-label="Back to Top"><i class="fas fa-arrow-up"></i></button>
+
+    <script src="script.js"></script>
+</body>
+</html>
